@@ -1,0 +1,6 @@
+SALES DASHBOARD INSIGHTS
+
+1. August recorded the highest sales among all months.
+2. South region shows strong sales performance.
+3. Technology category contributes the largest share of total sales.
+4. Sales dropped in July before rising again in August.
